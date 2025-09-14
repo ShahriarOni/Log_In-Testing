@@ -1,6 +1,6 @@
 Testing Requirement Document: Login Page 
 1. Introduction 
-The purpose of this document is to outline the testing requirements for the Orange HRM Login 
+The purpose of this document is to outline the testing requirements for Login 
 page. This document covers the positive and negative test scenarios to ensure the functionality, 
 usability, and security of the login page. 
 2. Scope 
